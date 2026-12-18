@@ -11,7 +11,7 @@ A Streamlit application that collects and manages GitHub repository data. It is 
 python -m pip install -r requirements.txt
 python fetch_data.py
 python load_data.py
-streamlit run app.py
+streamlit run main.py
 ```
 
 To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and put your key in it (never upload that file).
@@ -22,5 +22,5 @@ To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/se
 |---|---|
 | `fetch_data.py` | Gets the data from the GitHub API |
 | `load_data.py` | Copies it into the database |
-| `app.py`, `pages/` | The Streamlit app |
+| `main.py`, `pages/` | The Streamlit app |
 | `app_model/` | The code: database, users, data, login state and AI |
