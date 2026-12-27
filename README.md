@@ -3,7 +3,6 @@
 
 A Streamlit application that collects and manages GitHub repository data. It is designed for users who want to view, search and manage repository information, with an AI assistant to answer questions about the data.
 
-**Data:** GitHub API – https://api.github.com/
 
 ## Run it
 
